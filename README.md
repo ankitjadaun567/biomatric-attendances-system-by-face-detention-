@@ -1,0 +1,2 @@
+# biomatric-attendances-system-by-face-detention-
+Biometric Face Detection–Based Employee Attendance System  The Biometric Face Detection–Based Employee Attendance System is a smart and automated solution designed to manage employee attendance using facial recognition technology. Traditional attendance systems such as manual registers, RFID cards, or fingerprint scanners often face issues like pro
